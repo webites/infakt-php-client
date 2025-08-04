@@ -1,0 +1,22 @@
+{
+    "name": "webites/infakt-php-client",
+    "description": "PHP Client for inFakt api",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.9",
+        "psr/log": "^3.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Webites\\Infakt\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "webites",
+            "email": "lgolabek@outlook.com"
+        }
+    ]
+}
